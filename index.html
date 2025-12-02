@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Elite Properties - Your trusted partner in finding dream homes and investment properties">
+    <title>Elite Properties - Premier Real Estate Company</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <i class="fas fa-building"></i>
+                    <span>Elite Properties</span>
+                </div>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#properties" class="nav-link">Properties</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#team" class="nav-link">Our Team</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Find Your Dream Property</h1>
+            <p class="hero-subtitle">Discover luxury homes and prime real estate investments</p>
+            
+            <!-- Property Search Widget -->
+            <div class="search-widget">
+                <div class="search-tabs">
+                    <button class="tab-btn active" data-tab="buy">Buy</button>
+                    <button class="tab-btn" data-tab="rent">Rent</button>
+                    <button class="tab-btn" data-tab="sell">Sell</button>
+                </div>
+                <form class="search-form" id="search-form">
+                    <div class="search-inputs">
+                        <div class="search-field">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <input type="text" placeholder="Location" id="location">
+                        </div>
+                        <div class="search-field">
+                            <i class="fas fa-home"></i>
+                            <select id="property-type">
+                                <option value="">Property Type</option>
+                                <option value="house">House</option>
+                                <option value="apartment">Apartment</option>
+                                <option value="villa">Villa</option>
+                                <option value="land">Land</option>
+                                <option value="commercial">Commercial</option>
+                            </select>
+                        </div>
+                        <div class="search-field">
+                            <i class="fas fa-dollar-sign"></i>
+                            <select id="price-range">
+                                <option value="">Price Range</option>
+                                <option value="0-100k">$0 - $100,000</option>
+                                <option value="100k-300k">$100,000 - $300,000</option>
+                                <option value="300k-500k">$300,000 - $500,000</option>
+                                <option value="500k-1m">$500,000 - $1M</option>
+                                <option value="1m+">$1M+</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-search"></i> Search
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <i class="fas fa-home"></i>
+                    <h3>5,000+</h3>
+                    <p>Properties Sold</p>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-users"></i>
+                    <h3>8,500+</h3>
+                    <p>Happy Clients</p>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-award"></i>
+                    <h3>15+</h3>
+                    <p>Years Experience</p>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-handshake"></i>
+                    <h3>98%</h3>
+                    <p>Client Satisfaction</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=600&h=700&fit=crop" alt="Modern office building">
+                    <div class="experience-badge">
+                        <h3>15+</h3>
+                        <p>Years of Excellence</p>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <span class="section-tag">About Us</span>
+                    <h2 class="section-title">Leading Real Estate Company Since 2010</h2>
+                    <div class="title-underline"></div>
+                    <p>Elite Properties has been at the forefront of the real estate industry, providing exceptional service and expert guidance to clients seeking their dream homes or investment opportunities.</p>
+                    <p>With over 15 years of experience, our team of dedicated professionals has helped thousands of families find their perfect property. We specialize in residential, commercial, and luxury real estate across prime locations.</p>
+                    
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Expert Market Analysis</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Transparent Pricing</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Legal Assistance</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>After-Sales Support</span>
+                        </div>
+                    </div>
+                    
+                    <a href="#contact" class="btn btn-primary">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Properties Section -->
+    <section class="properties" id="properties">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Featured Properties</span>
+                <h2 class="section-title">Discover Our Premium Listings</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <!-- Property Filter -->
+            <div class="property-filters">
+                <button class="filter-btn active" data-filter="all">All Properties</button>
+                <button class="filter-btn" data-filter="house">Houses</button>
+                <button class="filter-btn" data-filter="apartment">Apartments</button>
+                <button class="filter-btn" data-filter="villa">Villas</button>
+                <button class="filter-btn" data-filter="commercial">Commercial</button>
+            </div>
+
+            <div class="properties-grid">
+                <!-- Property Card 1 -->
+                <div class="property-card" data-category="villa">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=500&h=400&fit=crop" alt="Luxury Villa">
+                        <div class="property-badge">For Sale</div>
+                        <div class="property-actions">
+                            <button class="action-btn"><i class="fas fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-share-alt"></i></button>
+                        </div>
+                    </div>
+                    <div class="property-info">
+                        <div class="property-price">$1,250,000</div>
+                        <h3>Modern Luxury Villa</h3>
+                        <p class="property-location"><i class="fas fa-map-marker-alt"></i> Beverly Hills, California</p>
+                        <div class="property-features">
+                            <span><i class="fas fa-bed"></i> 5 Beds</span>
+                            <span><i class="fas fa-bath"></i> 4 Baths</span>
+                            <span><i class="fas fa-ruler-combined"></i> 4,500 sqft</span>
+                        </div>
+                        <div class="property-footer">
+                            <div class="agent-info">
+                                <img src="https://i.pravatar.cc/50?img=12" alt="Agent">
+                                <span>Sarah Mitchell</span>
+                            </div>
+                            <a href="#contact" class="btn-small">View Details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Property Card 2 -->
+                <div class="property-card" data-category="apartment">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=500&h=400&fit=crop" alt="Penthouse Apartment">
+                        <div class="property-badge featured">Featured</div>
+                        <div class="property-actions">
+                            <button class="action-btn"><i class="fas fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-share-alt"></i></button>
+                        </div>
+                    </div>
+                    <div class="property-info">
+                        <div class="property-price">$850,000</div>
+                        <h3>Downtown Penthouse</h3>
+                        <p class="property-location"><i class="fas fa-map-marker-alt"></i> Manhattan, New York</p>
+                        <div class="property-features">
+                            <span><i class="fas fa-bed"></i> 3 Beds</span>
+                            <span><i class="fas fa-bath"></i> 3 Baths</span>
+                            <span><i class="fas fa-ruler-combined"></i> 2,800 sqft</span>
+                        </div>
+                        <div class="property-footer">
+                            <div class="agent-info">
+                                <img src="https://i.pravatar.cc/50?img=33" alt="Agent">
+                                <span>Michael Chen</span>
+                            </div>
+                            <a href="#contact" class="btn-small">View Details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Property Card 3 -->
+                <div class="property-card" data-category="house">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6?w=500&h=400&fit=crop" alt="Family House">
+                        <div class="property-badge">For Rent</div>
+                        <div class="property-actions">
+                            <button class="action-btn"><i class="fas fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-share-alt"></i></button>
+                        </div>
+                    </div>
+                    <div class="property-info">
+                        <div class="property-price">$4,500<span>/month</span></div>
+                        <h3>Suburban Family Home</h3>
+                        <p class="property-location"><i class="fas fa-map-marker-alt"></i> Austin, Texas</p>
+                        <div class="property-features">
+                            <span><i class="fas fa-bed"></i> 4 Beds</span>
+                            <span><i class="fas fa-bath"></i> 3 Baths</span>
+                            <span><i class="fas fa-ruler-combined"></i> 3,200 sqft</span>
+                        </div>
+                        <div class="property-footer">
+                            <div class="agent-info">
+                                <img src="https://i.pravatar.cc/50?img=5" alt="Agent">
+                                <span>Emma Williams</span>
+                            </div>
+                            <a href="#contact" class="btn-small">View Details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Property Card 4 -->
+                <div class="property-card" data-category="commercial">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=500&h=400&fit=crop" alt="Commercial Building">
+                        <div class="property-badge">For Sale</div>
+                        <div class="property-actions">
+                            <button class="action-btn"><i class="fas fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-share-alt"></i></button>
+                        </div>
+                    </div>
+                    <div class="property-info">
+                        <div class="property-price">$3,500,000</div>
+                        <h3>Prime Office Building</h3>
+                        <p class="property-location"><i class="fas fa-map-marker-alt"></i> Downtown Chicago</p>
+                        <div class="property-features">
+                            <span><i class="fas fa-building"></i> 12 Floors</span>
+                            <span><i class="fas fa-car"></i> 80 Parking</span>
+                            <span><i class="fas fa-ruler-combined"></i> 25,000 sqft</span>
+                        </div>
+                        <div class="property-footer">
+                            <div class="agent-info">
+                                <img src="https://i.pravatar.cc/50?img=68" alt="Agent">
+                                <span>David Johnson</span>
+                            </div>
+                            <a href="#contact" class="btn-small">View Details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Property Card 5 -->
+                <div class="property-card" data-category="apartment">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=500&h=400&fit=crop" alt="Modern Apartment">
+                        <div class="property-badge">For Rent</div>
+                        <div class="property-actions">
+                            <button class="action-btn"><i class="fas fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-share-alt"></i></button>
+                        </div>
+                    </div>
+                    <div class="property-info">
+                        <div class="property-price">$2,800<span>/month</span></div>
+                        <h3>City Center Apartment</h3>
+                        <p class="property-location"><i class="fas fa-map-marker-alt"></i> San Francisco, CA</p>
+                        <div class="property-features">
+                            <span><i class="fas fa-bed"></i> 2 Beds</span>
+                            <span><i class="fas fa-bath"></i> 2 Baths</span>
+                            <span><i class="fas fa-ruler-combined"></i> 1,500 sqft</span>
+                        </div>
+                        <div class="property-footer">
+                            <div class="agent-info">
+                                <img src="https://i.pravatar.cc/50?img=47" alt="Agent">
+                                <span>Lisa Anderson</span>
+                            </div>
+                            <a href="#contact" class="btn-small">View Details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Property Card 6 -->
+                <div class="property-card" data-category="house">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=500&h=400&fit=crop" alt="Modern House">
+                        <div class="property-badge featured">Featured</div>
+                        <div class="property-actions">
+                            <button class="action-btn"><i class="fas fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-share-alt"></i></button>
+                        </div>
+                    </div>
+                    <div class="property-info">
+                        <div class="property-price">$625,000</div>
+                        <h3>Contemporary Home</h3>
+                        <p class="property-location"><i class="fas fa-map-marker-alt"></i> Seattle, Washington</p>
+                        <div class="property-features">
+                            <span><i class="fas fa-bed"></i> 4 Beds</span>
+                            <span><i class="fas fa-bath"></i> 2.5 Baths</span>
+                            <span><i class="fas fa-ruler-combined"></i> 2,900 sqft</span>
+                        </div>
+                        <div class="property-footer">
+                            <div class="agent-info">
+                                <img src="https://i.pravatar.cc/50?img=14" alt="Agent">
+                                <span>Robert Taylor</span>
+                            </div>
+                            <a href="#contact" class="btn-small">View Details</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center">
+                <a href="#contact" class="btn btn-outline">View All Properties</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our Services</span>
+                <h2 class="section-title">Comprehensive Real Estate Solutions</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>Property Sales</h3>
+                    <p>Expert guidance in buying and selling residential and commercial properties with transparent pricing and legal support.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-key"></i>
+                    </div>
+                    <h3>Property Rental</h3>
+                    <p>Find the perfect rental property or list your property with our comprehensive rental management services.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Investment Consulting</h3>
+                    <p>Strategic investment advice backed by market research to maximize your real estate portfolio returns.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-calculator"></i>
+                    </div>
+                    <h3>Property Valuation</h3>
+                    <p>Accurate property appraisal services using advanced market analysis and comparable sales data.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-file-contract"></i>
+                    </div>
+                    <h3>Legal Documentation</h3>
+                    <p>Complete assistance with contracts, title transfers, and all legal paperwork for hassle-free transactions.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>Property Management</h3>
+                    <p>Full-service property management including maintenance, tenant screening, and rent collection.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team" id="team">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our Team</span>
+                <h2 class="section-title">Meet Our Expert Agents</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="team-grid">
+                <div class="team-card">
+                    <div class="team-image">
+                        <img src="https://i.pravatar.cc/300?img=12" alt="Sarah Mitchell">
+                        <div class="team-overlay">
+                            <div class="social-links">
+                                <a href="#"><i class="fab fa-linkedin"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>Sarah Mitchell</h3>
+                        <p class="team-role">Senior Real Estate Agent</p>
+                        <div class="team-stats">
+                            <span><i class="fas fa-home"></i> 450+ Sales</span>
+                            <span><i class="fas fa-star"></i> 4.9 Rating</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="team-card">
+                    <div class="team-image">
+                        <img src="https://i.pravatar.cc/300?img=33" alt="Michael Chen">
+                        <div class="team-overlay">
+                            <div class="social-links">
+                                <a href="#"><i class="fab fa-linkedin"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>Michael Chen</h3>
+                        <p class="team-role">Commercial Property Specialist</p>
+                        <div class="team-stats">
+                            <span><i class="fas fa-home"></i> 380+ Sales</span>
+                            <span><i class="fas fa-star"></i> 4.8 Rating</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="team-card">
+                    <div class="team-image">
+                        <img src="https://i.pravatar.cc/300?img=5" alt="Emma Williams">
+                        <div class="team-overlay">
+                            <div class="social-links">
+                                <a href="#"><i class="fab fa-linkedin"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>Emma Williams</h3>
+                        <p class="team-role">Residential Property Expert</p>
+                        <div class="team-stats">
+                            <span><i class="fas fa-home"></i> 520+ Sales</span>
+                            <span><i class="fas fa-star"></i> 5.0 Rating</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="team-card">
+                    <div class="team-image">
+                        <img src="https://i.pravatar.cc/300?img=68" alt="David Johnson">
+                        <div class="team-overlay">
+                            <div class="social-links">
+                                <a href="#"><i class="fab fa-linkedin"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>David Johnson</h3>
+                        <p class="team-role">Luxury Property Consultant</p>
+                        <div class="team-stats">
+                            <span><i class="fas fa-home"></i> 290+ Sales</span>
+                            <span><i class="fas fa-star"></i> 4.9 Rating</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Testimonials</span>
+                <h2 class="section-title">What Our Clients Say</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"Elite Properties helped us find our dream home in just two weeks! Their team was professional, responsive, and truly understood our needs. Highly recommended!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://i.pravatar.cc/80?img=31" alt="Client">
+                        <div>
+                            <h4>Jennifer Adams</h4>
+                            <span>Homeowner, Beverly Hills</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"Outstanding service from start to finish. They handled all the paperwork and negotiations, making our property purchase completely stress-free. Thank you!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://i.pravatar.cc/80?img=15" alt="Client">
+                        <div>
+                            <h4>Robert Martinez</h4>
+                            <span>Investor, Miami</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"The best real estate company I've ever worked with. Their market knowledge and negotiation skills saved us thousands. We couldn't be happier!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://i.pravatar.cc/80?img=20" alt="Client">
+                        <div>
+                            <h4>Amanda Thompson</h4>
+                            <span>Business Owner, New York</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Find Your Perfect Property?</h2>
+                <p>Let our expert team guide you through every step of your real estate journey</p>
+                <div class="cta-buttons">
+                    <a href="#contact" class="btn btn-primary">Get Started Today</a>
+                    <a href="tel:+15551234567" class="btn btn-outline-white">
+                        <i class="fas fa-phone"></i> Call Us Now
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Contact Us</span>
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-card">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h4>Our Office</h4>
+                        <p>123 Business Avenue<br>Suite 500, New York, NY 10001</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-phone"></i>
+                        <h4>Phone Numbers</h4>
+                        <p>+1 (555) 123-4567<br>+1 (555) 987-6543</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-envelope"></i>
+                        <h4>Email Address</h4>
+                        <p>info@eliteproperties.com<br>support@eliteproperties.com</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-clock"></i>
+                        <h4>Working Hours</h4>
+                        <p>Mon - Fri: 9:00 AM - 6:00 PM<br>Sat - Sun: 10:00 AM - 4:00 PM</p>
+                    </div>
+                </div>
+                <form class="contact-form" id="contact-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="tel" placeholder="Phone Number" required>
+                        </div>
+                        <div class="form-group">
+                            <select required>
+                                <option value="">Inquiry Type</option>
+                                <option value="buy">Buy Property</option>
+                                <option value="sell">Sell Property</option>
+                                <option value="rent">Rent Property</option>
+                                <option value="invest">Investment</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <textarea rows="5" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-building"></i> Elite Properties</h3>
+                    <p>Your trusted partner in finding dream homes and investment properties. Excellence in real estate since 2010.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#properties">Properties</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#team">Our Team</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Property Types</h4>
+                    <ul>
+                        <li><a href="#properties">Residential Houses</a></li>
+                        <li><a href="#properties">Luxury Villas</a></li>
+                        <li><a href="#properties">Apartments</a></li>
+                        <li><a href="#properties">Commercial Buildings</a></li>
+                        <li><a href="#properties">Land & Plots</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe to receive property updates and market insights!</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email address">
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Elite Properties. All Rights Reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top -->
+    <button class="scroll-top" id="scroll-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
